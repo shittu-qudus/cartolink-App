@@ -1,29 +1,47 @@
- # CARTOLINK ASSIGNMENT 
+# 📱 CartoLink Assignment
 
-  # features
-    •  Image picker
-	•	Picturs slides
-    •	Mobile Responsiveness
-🛠️ Tech Stack
+A simple React Native + Expo project demonstrating image picking, picture slides, and mobile responsiveness.
 
-	•	React Native
-	•	Stylesheets
-	•	Typescript
-    •	Expo
-📸  Screenshots
+---
+
+## ✨ Features
+- 📷 **Image Picker** – select and display images from the device gallery.  
+- 🖼️ **Picture Slides** – smoothly slide between multiple images.  
+- 📱 **Mobile Responsiveness** – layouts optimized for different screen sizes.
+
+---
+
+## 🛠️ Tech Stack
+- ⚛️ React Native  
+- 🎨 Stylesheets  
+- 🟦 TypeScript  
+- 🚀 Expo  
+
+---
+
+## 📸 Screenshots
 ![Home Screen](./assets/ss.png)
 
-⚙️ Installation
+---
+
+## ⚙️ Installation
 
 Clone the repository:
-git clone  https://github.com/shittu-qudus/cartolink-App.git
-cd my-app
 
-├── carttolink web
-├── my-app
-├── Assets
-├── node modules
-├── .gitignore
-├── /package.json       
-├── tsconfig.json
-└── README.md
+```bash
+git clone https://github.com/shittu-qudus/cartolink-App.git
+cd cartolink-App/my-app
+npm install
+npx expo start
+
+
+cartolink-App/
+├── carttolink-web/      
+├── my-app/              # Main React Native app
+│   ├── assets/          # Images, screenshots, etc.
+│   ├── node_modules/    # Dependencies
+│   ├── App.tsx          # App entry point
+│   ├── package.json     # Project dependencies
+│   ├── tsconfig.json    # TypeScript config
+│   ├── .gitignore
+│   └── README.md

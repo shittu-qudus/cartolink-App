@@ -224,14 +224,15 @@ const styles = StyleSheet.create({
   },
   textInput: {
     height: height * 0.18,
-    borderColor: 'gray',
+    borderColor: 'white',
     borderWidth: 0,
     paddingHorizontal: moderateScale(10),
     width: '100%',
     alignSelf: 'center',
     borderRadius: moderateScale(5),
     textAlignVertical: 'top',
-    fontSize: moderateScale(16),
+    fontSize: moderateScale(20),
+    color: 'white',
   },
   addImageButton: {
     flexDirection: 'row',
